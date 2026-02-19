@@ -10,6 +10,8 @@ a .centaur file is just a sequence of bash commands to install a package. Inspir
 
 # Creating .centaur files
 
+## Rules
+
 There are a couple of things that you need to remember when writing .centaur files:
 
 ### Each command is separated by a blank line
